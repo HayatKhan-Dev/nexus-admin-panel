@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, rgb(172, 172, 172), rgba(153, 153, 153, 0.404))
+}
+
+.container {
+    padding: 40px;
+    border: 1px solid rgb(247, 245, 245);
+    border-radius: 20px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.form-group {
+    margin: 15px 0;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.text-container {
+    text-align: center;
+    margin-bottom: 20px
+}
+
+.text-container h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.small-text {
+    font-size: 0.90rem;
+    font-weight: 400;
+    color: rgba(104, 102, 102, 0.616)
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 40px;
+    }
+    .container {
+        width: 100%;
+    }
+}

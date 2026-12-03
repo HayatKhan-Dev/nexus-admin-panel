@@ -1,0 +1,281 @@
+/* ==========================================================
+   ADD USER PAGE  (loads AFTER dashboard.css and users.css,
+   reuses their variables, spacing and components)
+   ========================================================== */
+
+/* the page heading, panel and side card already get the
+   riseIn animation from users.css; this only adds the form */
+
+/* breadcrumb link (Users) */
+
+.breadcrumb a {
+    transition: 0.2s;
+}
+
+.breadcrumb a:hover {
+    color: var(--lime);
+}
+
+/* ---------- FORM PANEL ---------- */
+
+.form-panel {
+    padding: 24px;
+}
+
+.form-panel .section-note i {
+    font-size: 8px;
+    color: var(--lime);
+    margin-right: 4px;
+}
+
+.user-form {
+    display: block;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+/* ---------- LABELS ---------- */
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+
+    color: #8193ac;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.form-group label b {
+    color: var(--lime);
+    font-weight: 800;
+}
+
+/* ---------- INPUTS ---------- */
+
+.input-box {
+    position: relative;
+}
+
+.input-box>i:first-child {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+
+    color: var(--muted);
+    font-size: 12px;
+    pointer-events: none;
+
+    transition: 0.25s ease;
+}
+
+.input-box input,
+.input-box select {
+    width: 100%;
+    height: 46px;
+
+    padding: 0 15px 0 41px;
+
+    background: rgba(11, 16, 32, 0.35);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    outline: none;
+
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+
+    transition: 0.25s ease;
+}
+
+.input-box input::placeholder {
+    color: #5f6f8a;
+}
+
+.input-box input:hover,
+.input-box select:hover {
+    border-color: rgba(148, 163, 184, 0.3);
+}
+
+.input-box input:focus,
+.input-box select:focus {
+    border-color: rgba(194, 249, 112, 0.45);
+    box-shadow: 0 0 0 4px rgba(194, 249, 112, 0.07);
+}
+
+.input-box:focus-within>i:first-child {
+    color: var(--lime);
+}
+
+/* select */
+
+.select-box select {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 40px;
+    cursor: pointer;
+    color-scheme: dark;
+}
+
+.select-box select option {
+    background: var(--surface);
+    color: var(--text);
+}
+
+.select-box .caret {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+
+    color: var(--muted);
+    font-size: 10px;
+    pointer-events: none;
+}
+
+/* ---------- ACTIONS ---------- */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+/* primary-button is styled for links; make it work as a <button> */
+
+button.primary-button {
+    border: none;
+    cursor: pointer;
+}
+
+.primary-button:focus-visible,
+.ghost-button:focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 3px;
+}
+
+/* ---------- FEEDBACK ALERTS (for later PHP messages) ---------- */
+
+.form-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    padding: 14px 16px;
+    margin-bottom: 20px;
+
+    border: 1px solid;
+    border-radius: 11px;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.form-alert i {
+    margin-top: 3px;
+    font-size: 13px;
+}
+
+.form-alert strong {
+    display: block;
+    font-size: 11px;
+}
+
+.form-alert ul {
+    margin: 4px 0 0 16px;
+    color: var(--muted);
+}
+
+.form-alert.error {
+    color: #ff9a9a;
+    background: rgba(250, 139, 139, 0.08);
+    border-color: rgba(250, 139, 139, 0.25);
+}
+
+.form-alert.success {
+    color: var(--lime);
+    background: rgba(194, 249, 112, 0.08);
+    border-color: rgba(194, 249, 112, 0.25);
+}
+
+.form-alert.warning {
+    color: var(--orange);
+    background: rgba(255, 182, 110, 0.08);
+    border-color: rgba(255, 182, 110, 0.25);
+}
+
+/* ---------- INFO PANEL ---------- */
+
+.info-text {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.status-guide {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.status-guide li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.status-guide p {
+    color: var(--muted);
+    font-size: 9px;
+    text-align: right;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 1250px) {
+    .users-side {
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-panel {
+        padding: 16px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .form-actions>* {
+        justify-content: center;
+    }
+}

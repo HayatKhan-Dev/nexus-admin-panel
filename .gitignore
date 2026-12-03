@@ -1,0 +1,27 @@
+
+# Local database configuration
+/config/db.php
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Uploaded user files
+/uploads/users/*
+!/uploads/users/.gitkeep
+
+# Uploaded product files
+/uploads/products/*
+!/uploads/products/.gitkeep
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
