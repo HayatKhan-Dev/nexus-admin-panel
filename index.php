@@ -11,7 +11,6 @@
     include "config/db.php";
 
 
-    // TOTAL USERS
     $totalUsersResult = mysqli_query($conn, "SELECT COUNT(*) AS total FROM users");
 
     if (!$totalUsersResult) {
@@ -115,7 +114,7 @@
                         <span>Users</span>
                     </a>
 
-                    <a href="products/" class="nav-link">
+                    <a href="products.php" class="nav-link">
                         <i class="fa-solid fa-box"></i>
                         <span>Products</span>
                     </a>

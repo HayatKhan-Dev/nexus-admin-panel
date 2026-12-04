@@ -70,7 +70,7 @@ if (!$result) {
                         <i class="fa-solid fa-chevron-right arrow"></i>
                     </a>
 
-                    <a href="products/" class="nav-link">
+                    <a href="products.php" class="nav-link">
                         <i class="fa-solid fa-box"></i>
                         <span>Products</span>
                     </a>
